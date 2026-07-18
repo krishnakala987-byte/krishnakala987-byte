@@ -17,6 +17,10 @@ Python, Go, Bash, Linux
 
 **A few projects worth a look**
 
+[django-production-deploy-lab](https://github.com/krishnakala987-byte/django-production-deploy-lab)
+
+A Django stack run like production on a single EC2 box: Gunicorn with Uvicorn workers behind NGINX on a unix socket, managed by systemd as a non-root user. I broke it on purpose to learn how it heals: kill -9 drills, a Redis outage, a 95% disk fill, and 502 socket faults, each root-caused from journalctl and NGINX logs. Along the way I cut a 200,000-row full-table scan to an indexed lookup (verified with EXPLAIN) and proved the nightly backups actually restore.
+
 [KubeIntel-AI-Platform](https://github.com/krishnakala987-byte/KubeIntel-AI-Platform)  
 An AI-assisted Kubernetes operations platform running on EKS. It reads live cluster state and logs to triage incidents, detect anomalies across common failure signatures (CrashLoopBackOff, OOMKilled, ImagePullBackOff, probe and RBAC errors), and score deployment health. Hardened with OIDC/IRSA IAM and shipped through a pytest-gated CI/CD pipeline.
 
