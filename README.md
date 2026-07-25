@@ -46,4 +46,4 @@ A small microservices stack in Node.js (API gateway, auth, and an ops service wi
 
 **Education and certifications**
 
-I studied Computer Science and Engineering at DIT University, Dehradun, from 2019 to 2022, completing three years of the four-year program. I have worked through the AWS Cloud Practitioner Essentials course on Skill Builder, which is a course rather than the certification, and I am currently preparing for the AWS Solutions Architect Associate (SAA-C03) exam.
+I studied Computer Science and Engineering at DIT University, Dehradun, from 2019 to 2022. I have worked through the AWS Cloud Practitioner Essentials course on Skill Builder, which is a course rather than the certification, and I am currently preparing for the AWS Solutions Architect Associate (SAA-C03) exam.
